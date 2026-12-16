@@ -13,7 +13,7 @@ const highlights = [
   {
     icon: FiServer,
     title: 'Backend',
-    desc: 'Developing REST APIs with Python & FastAPI, expanding into Node.js',
+    desc: 'Developing REST APIs with Python (FastAPI), Node.js (Express.js) & PostgreSQL',
     color: 'text-purple-400',
     bg: 'from-purple-500/15 to-purple-500/5',
     border: 'hover:border-purple-400/25',
@@ -29,7 +29,7 @@ const highlights = [
   {
     icon: FiZap,
     title: 'Learning',
-    desc: 'Actively mastering Node.js, Express, cloud deployment & microservices',
+    desc: 'Deepening skills in microservices, system design, Docker & cloud-native deployment',
     color: 'text-emerald-400',
     bg: 'from-emerald-500/15 to-emerald-500/5',
     border: 'hover:border-emerald-400/25',

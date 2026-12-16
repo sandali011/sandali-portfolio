@@ -7,7 +7,7 @@ const roles = [
   'Full-Stack Developer',
   'React & Flutter Developer',
   'IT Undergraduate @ ITUM',
-  'FastAPI & Backend Explorer',
+  'Node.js & FastAPI Backend Dev',
   'Open Source Enthusiast',
 ]
 
