@@ -3,6 +3,7 @@ import { FiGithub, FiExternalLink, FiLock } from 'react-icons/fi'
 import { projects } from '../data/portfolioData'
 
 const accentMap = {
+  indigo:  'border-indigo-400/50  text-indigo-400',
   cyan:    'border-cyan-400/50   text-cyan-400',
   purple:  'border-purple-400/50 text-purple-400',
   emerald: 'border-emerald-400/50 text-emerald-400',
@@ -120,7 +121,7 @@ export default function Projects() {
         </motion.div>
 
         {/* Cards grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}

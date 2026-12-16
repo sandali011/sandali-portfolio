@@ -106,7 +106,7 @@ export default function About() {
               className="grid grid-cols-3 gap-4 pt-4"
             >
               {[
-                { label: 'Projects', value: '3+' },
+                { label: 'Projects', value: '4+' },
                 { label: 'Tech Stack', value: '15+' },
                 { label: 'Focus', value: 'Full-Stack' },
               ].map(({ label, value }) => (

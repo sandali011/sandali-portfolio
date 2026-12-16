@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import {
-  SiHtml5, SiCss, SiJavascript, SiReact, SiTailwindcss, SiVite,
+  SiHtml5, SiCss, SiJavascript, SiTypescript, SiReact, SiTailwindcss, SiVite,
   SiNodedotjs, SiExpress, SiPython, SiFastapi, SiSpringboot,
   SiMongodb, SiPostgresql, SiMysql,
   SiDocker, SiGit, SiGithub, SiGithubactions, SiVercel, SiPostman,
@@ -14,7 +14,8 @@ import { skillCategories, softSkills } from '../data/portfolioData'
 const skillIconMap = {
   'HTML5':          { icon: SiHtml5,          color: '#E34F26' },
   'CSS3':           { icon: SiCss,            color: '#1572B6' },
-  'JavaScript':     { icon: SiJavascript,    color: '#F7DF1E' },
+  'JavaScript':     { icon: SiJavascript,     color: '#F7DF1E' },
+  'TypeScript':     { icon: SiTypescript,     color: '#3178C6' },
   'Dart':           { icon: SiDart,           color: '#0175C2' },
   'Flutter':        { icon: SiFlutter,        color: '#02569B' },
   'React':          { icon: SiReact,          color: '#61DAFB' },

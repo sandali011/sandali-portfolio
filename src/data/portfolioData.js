@@ -18,58 +18,77 @@ export const personalInfo = {
 export const projects = [
   {
     id: 1,
+    title: 'StudyMate AI',
+    emoji: '🤖',
+    description:
+      'Cross-platform (Web & Mobile) AI study workspace with selective multi-PDF RAG, Gemini Vision OCR, exam summaries, interactive MCQ quizzes, and AI essay grading.',
+    highlights: [
+      'Multi-PDF RAG pipeline with pypdf & Gemini Vision OCR for scanned PDFs',
+      'Scoped AI chat, exam summaries, structured MCQ quizzes & AI essay grading',
+      'JWT authentication & subject workspaces backed by Neon PostgreSQL',
+      'Responsive Material 3 UI with light/dark theme, voice Q&A & sources sidebar',
+      'Deployed live full-stack on Vercel (Flutter Web + FastAPI Serverless)',
+    ],
+    tech: ['Flutter', 'Python', 'FastAPI', 'PostgreSQL', 'Gemini AI', 'Vercel'],
+    github: 'https://github.com/sandali011/studymate-ai',
+    live: 'https://web-rho-tan-46.vercel.app',
+    gradient: 'from-indigo-500 to-cyan-500',
+    accentColor: 'indigo',
+  },
+  {
+    id: 2,
     title: 'ShopLK',
     emoji: '🛍️',
     description:
-      'Modern, high-performance e-commerce frontend built with React 19 and Tailwind CSS, featuring smooth search, state management, and cart persistence.',
+      'Full-stack e-commerce web application built with React, Tailwind CSS, Node.js, Express.js, and PostgreSQL featuring live stock tracking, ratings/reviews, and COD/Card checkout.',
     highlights: [
-      'Debounced instant search using React 19 useDeferredValue',
-      'Global cart state management with Context API & useReducer',
-      'Cart persistence using custom LocalStorage sync',
-      'Optimized performance with Code Splitting (React.lazy & Suspense)',
-      'Deployed live on Vercel with responsive mobile-first UI',
+      'JWT authentication with protected routes and persistent cart management',
+      'ACID database transactions for atomic stock updates and order cancellation',
+      'Live stock tracking, customer ratings/reviews, and COD/Card checkout flows',
+      'Debounced instant search and responsive mobile-first Tailwind UI',
+      'Deployed live on Vercel backed by Neon PostgreSQL',
     ],
-    tech: ['React 19', 'Tailwind CSS', 'JavaScript ES6+', 'Context API', 'Vercel', 'Vite'],
+    tech: ['React', 'Tailwind CSS', 'Node.js', 'Express.js', 'PostgreSQL', 'JWT', 'Vercel'],
     github: 'https://github.com/sandali011/shoplk--fullstack-',
     live: 'https://shoplk-fullstack.vercel.app',
     gradient: 'from-cyan-500 to-blue-600',
     accentColor: 'cyan',
   },
   {
-    id: 2,
-    title: 'Settle Up',
-    emoji: '💸',
-    description:
-      'Smart group expense splitter that minimises the number of payments using an optimal debt-simplification algorithm. Built with zero dependencies.',
-    highlights: [
-      'Greedy algorithm reduces n expenses to at most n-1 payments',
-      'Multiple payers per expense with net balance calculation',
-      'XSS-safe with full keyboard accessibility & ARIA labels',
-      'localStorage persistence with schema migration support',
-    ],
-    tech: ['JavaScript ES6+', 'HTML5', 'CSS3', 'LocalStorage', 'Responsive', 'A11y'],
-    github: 'https://github.com/sandali011/settle-up',
-    live: 'https://sandali011.github.io/settle-up/',
-    gradient: 'from-purple-500 to-pink-600',
-    accentColor: 'purple',
-  },
-  {
     id: 3,
     title: 'MicroLink',
     emoji: '🔗',
     description:
-      'Cross-platform mobile application with a high-performance Python backend, designed around microservice architecture patterns.',
+      'Cross-platform mobile application with decoupled Python FastAPI microservices and PostgreSQL, containerised with Docker for local development.',
     highlights: [
-      'Flutter frontend for cross-platform (iOS & Android)',
-      'FastAPI backend with async request handling',
-      'PostgreSQL for structured data management',
-      'RESTful API with clean architecture',
+      'Decoupled FastAPI microservices communicating via REST endpoints',
+      'Responsive Flutter frontend for cross-platform mobile (iOS & Android)',
+      'Structured PostgreSQL schemas with separation of concerns across services',
+      'Containerised backend services with Docker for reproducible testing',
     ],
-    tech: ['Flutter', 'Python', 'FastAPI', 'PostgreSQL', 'REST API'],
+    tech: ['Flutter', 'Python', 'FastAPI', 'PostgreSQL', 'Docker', 'REST API'],
     github: null,
     live: null,
     gradient: 'from-emerald-500 to-teal-600',
     accentColor: 'emerald',
+  },
+  {
+    id: 4,
+    title: 'Settle Up',
+    emoji: '💸',
+    description:
+      'Smart group expense splitter that minimises the number of payments using an optimal debt-simplification algorithm with client-side persistence.',
+    highlights: [
+      'Greedy algorithm reduces n expenses to at most n-1 payments',
+      'Multiple payers per expense with instant net balance calculation',
+      'XSS-safe with full keyboard accessibility & ARIA labels',
+      'localStorage persistence deployed live via GitHub Pages',
+    ],
+    tech: ['React', 'JavaScript ES6+', 'Tailwind CSS', 'GitHub Pages'],
+    github: 'https://github.com/sandali011/settle-up',
+    live: 'https://sandali011.github.io/settle-up/',
+    gradient: 'from-purple-500 to-pink-600',
+    accentColor: 'purple',
   },
 ]
 
@@ -77,7 +96,7 @@ export const skillCategories = [
   {
     label: 'Languages & Mobile',
     color: 'cyan',
-    skills: ['JavaScript', 'Python', 'Flutter', 'HTML5', 'CSS3'], // Dart අයින් කර Flutter පමණක් තැබුවා
+    skills: ['JavaScript', 'TypeScript', 'Python', 'Flutter', 'HTML5', 'CSS3'],
   },
   {
     label: 'Frontend',
